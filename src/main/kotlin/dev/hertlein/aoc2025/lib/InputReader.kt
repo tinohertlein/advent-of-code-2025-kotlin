@@ -15,7 +15,7 @@ object InputReader {
     }
 
     @SneakyThrows
-    private fun readInputFor(day: Day<*>, type: String): List<String> {
+    fun readInputFor(day: Day<*>, type: String): List<String> {
         val className = classNameOf(day)
         val filename = filenameFrom(className, type)
         return readInputFrom(filename)
