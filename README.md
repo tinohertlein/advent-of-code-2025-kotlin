@@ -1,8 +1,8 @@
 # 🎄🎄🎄Advent of Code 2025 - Kotlin 🎄🎄🎄
 
 ![](https://github.com/tinohertlein/advent-of-code-2025/actions/workflows/tests.yml/badge.svg)
-![](https://img.shields.io/badge/days%20completed-10-red)
-![](https://img.shields.io/badge/stars%20⭐-22-blue)
+![](https://img.shields.io/badge/days%20completed-12-red)
+![](https://img.shields.io/badge/stars%20⭐-24-blue)
 
 Welcome to the Advent of Code[^aoc] Kotlin project created by [tinohertlein](https://github.com/tinohertlein).
 
