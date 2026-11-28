@@ -35,7 +35,8 @@ internal class Day10Test {
                                 Button(listOf(2, 3)),
                                 Button(listOf(0, 2)),
                                 Button(listOf(0, 1)),
-                            )
+                            ),
+                            listOf(3, 5, 4, 7)
                         )
                     )
                 }
@@ -69,6 +70,30 @@ internal class Day10Test {
 
                     assertThat(actual).isEqualTo(2)
                 }
+            }
+        }
+
+        @Nested
+        internal inner class MinButtonPressesForJoltages {
+            @Test
+            fun `should calculate min button presses for sample 1`() {
+                val machine = Day10.Factory.Machine.of("[.##.] (3) (1,3) (2) (2,3) (0,2) (0,1) {3,5,4,7}")
+
+                assertThat(machine.minButtonPressesForJoltages()).isEqualTo(10)
+            }
+
+            @Test
+            fun `should calculate min button presses for sample 2`() {
+                val machine = Day10.Factory.Machine.of("[...#.] (0,2,3,4) (2,3) (0,4) (0,1,2) (1,2,3,4) {7,5,12,7,2}")
+
+                assertThat(machine.minButtonPressesForJoltages()).isEqualTo(12)
+            }
+
+            @Test
+            fun `should calculate min button presses for sample 3`() {
+                val machine = Day10.Factory.Machine.of("[.###.#] (0,1,2,3,4) (0,3,4) (0,1,2,4,5) (1,2) {10,11,11,5,10,5}")
+
+                assertThat(machine.minButtonPressesForJoltages()).isEqualTo(11)
             }
         }
 
@@ -107,12 +132,12 @@ internal class Day10Test {
     internal inner class Part2 {
         @Test
         fun sampleShouldBeSolved() {
-            assertThat(day.part2(InputReader.readSampleInputFor(day), Day.EMPTY)).isEqualTo(0L)
+            assertThat(day.part2(InputReader.readSampleInputFor(day), Day.EMPTY)).isEqualTo(33)
         }
 
         @ChallengeTest
         fun challengeShouldBeSolved() {
-            assertThat(day.part2(InputReader.readChallengeInputFor(day), Day.EMPTY)).isEqualTo(0L)
+            assertThat(day.part2(InputReader.readChallengeInputFor(day), Day.EMPTY)).isEqualTo(19763)
         }
     }
 }
